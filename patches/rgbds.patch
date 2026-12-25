@@ -1,5 +1,5 @@
 diff --git a/src/asm/parser.y b/src/asm/parser.y
-index dbe8c6e4..e1f43e49 100644
+index 435c1d1d..88be33a4 100644
 --- a/src/asm/parser.y
 +++ b/src/asm/parser.y
 @@ -58,6 +58,8 @@
@@ -21,10 +21,10 @@ index dbe8c6e4..e1f43e49 100644
  	| label directive
  ;
 diff --git a/src/asm/symbol.cpp b/src/asm/symbol.cpp
-index b21c9d62..56f4a13e 100644
+index 62a45621..e906eecf 100644
 --- a/src/asm/symbol.cpp
 +++ b/src/asm/symbol.cpp
-@@ -801,3 +801,33 @@ void sym_Init(time_t now) {
+@@ -806,3 +806,33 @@ void sym_Init(time_t now) {
  	sym_AddEqu(intern("__UTC_MINUTE__"), time_utc ? time_utc->tm_min : 0)->isBuiltin = true;
  	sym_AddEqu(intern("__UTC_SECOND__"), time_utc ? time_utc->tm_sec : 0)->isBuiltin = true;
  }
